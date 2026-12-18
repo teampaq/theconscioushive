@@ -336,6 +336,10 @@ h1.bh .big{font-size:clamp(1.5rem,7.3vw,3.2rem);line-height:1}
 .sheet__ic{border-radius:22px}
 .legend i{border-radius:11px}
 }
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0}
+.hero__logo{display:block;line-height:0;margin:4px 0 6px}
+.hero__logo svg{display:block;width:clamp(170px,52vw,240px);height:auto;aspect-ratio:940/867}
+@media (min-width:960px){.hero__logo svg{width:clamp(260px,24vw,340px)}}
 </style>
 </head>
 <body>
@@ -457,14 +461,13 @@ h1.bh .big{font-size:clamp(1.5rem,7.3vw,3.2rem);line-height:1}
 <section class="hero" aria-labelledby="h-welcome">
   <div class="wrap hero__grid">
     <div class="hero__main" style="display:grid;gap:22px">
-      <h1 id="h-welcome" class="bh rise"><span class="lead">A Sunday away from the ordinary.</span><span class="vr" aria-hidden="true"></span><span class="big"><span class="nw">Gratitude ·</span> <span class="nw">The Dang Project ·</span> <span class="nw">Edition 01</span></span></h1>
+      <h1 id="h-welcome" class="hero__logo rise"><svg viewBox="0 0 940 867" aria-hidden="true" focusable="false"><use href="#l-badge"/></svg><span class="sr">The Conscious Hive · Gratitude · The Dang Project · Edition 01</span></h1>
       <div class="hero__actions rise">
         <a class="btn btn--primary" href="#map">Open the Hive Map <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="link" href="#taste">A Taste of Dang</a>
       </div>
     </div>
     <div class="hero__side" style="display:grid;gap:16px">
-      <svg class="hero__badge" viewBox="0 0 940 867" role="img" aria-label="The Conscious Hive"><use href="#l-badge"/></svg>
       <p class="lede rise">Today, we invite you to discover the world of honeybees, immerse yourself in the culture of Dang, enjoy food rooted in tradition, and meet the people whose knowledge and craftsmanship sustain it.</p>
       <p class="lede rise" style="color:var(--ink)"><strong style="font-weight:650">Take your time, explore, share stories and discover something unexpected.</strong></p>
       <div class="hosted rise">
