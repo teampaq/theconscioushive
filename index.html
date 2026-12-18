@@ -340,6 +340,41 @@ h1.bh .big{font-size:clamp(1.5rem,7.3vw,3.2rem);line-height:1}
 .hero__logo{display:block;line-height:0;margin:4px 0 6px}
 .hero__logo svg{display:block;width:clamp(170px,52vw,240px);height:auto;aspect-ratio:940/867}
 @media (min-width:960px){.hero__logo svg{width:clamp(260px,24vw,340px)}}
+/* centred hero, two-column actions, desktop-adapted */
+.hero__grid,.hero__grid.wrap{grid-template-columns:1fr;justify-items:center;text-align:center;gap:22px}
+.hero__main{justify-items:center;width:100%}
+.hero__side{justify-items:center;align-self:auto;max-width:42rem}
+.hero__logo{margin:4px auto 2px}
+.hero__logo svg{margin-inline:auto}
+.hero__actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:480px;margin:6px auto 0;justify-items:stretch}
+.hero__actions .btn{width:100%;min-width:0;padding:0 10px;font-size:.875rem;gap:6px}
+.hero .lede{margin-inline:auto}
+.hosted{justify-content:center;width:100%}
+@media (min-width:420px){.hero__actions .btn{font-size:1rem;padding:0 18px}}
+@media (min-width:960px){
+  .hero{padding:72px 0 80px}
+  .hero__logo svg{width:clamp(280px,22vw,360px)}
+  .hero__actions{max-width:560px;gap:16px}
+  .hero__actions .btn{min-height:58px;font-size:1.0625rem}
+  .hero__side{max-width:46rem;gap:18px}
+  .hero__side .lede{font-size:1.1875rem}
+}
+/* monitors: wider canvas, larger map, flat desktop details panel */
+@media (min-width:960px){
+  .sheet{border-radius:0;background:none}
+  .mapside{position:sticky;top:96px}
+}
+@media (min-width:1440px){
+  .wrap,.maplay{max-width:1320px}
+  .maplay{grid-template-columns:minmax(0,520px) 1fr;column-gap:88px}
+  .mapsec__head p,.sheet p{font-size:1.0625rem}
+  .sheet h3{font-size:1.5rem}
+  .hero__logo svg{width:380px}
+}
+@media (min-width:1920px){
+  .wrap,.maplay{max-width:1480px}
+  .maplay{grid-template-columns:minmax(0,600px) 1fr}
+}
 </style>
 </head>
 <body>
@@ -463,8 +498,8 @@ h1.bh .big{font-size:clamp(1.5rem,7.3vw,3.2rem);line-height:1}
     <div class="hero__main" style="display:grid;gap:22px">
       <h1 id="h-welcome" class="hero__logo rise"><svg viewBox="0 0 940 867" aria-hidden="true" focusable="false"><use href="#l-badge"/></svg><span class="sr">The Conscious Hive · Gratitude · The Dang Project · Edition 01</span></h1>
       <div class="hero__actions rise">
-        <a class="btn btn--primary" href="#map">Open the Hive Map <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="link" href="#taste">A Taste of Dang</a>
+        <a class="btn btn--primary" href="#map">Open the Hive Map</a>
+        <a class="btn btn--line" href="#taste">A Taste of Dang</a>
       </div>
     </div>
     <div class="hero__side" style="display:grid;gap:16px">
